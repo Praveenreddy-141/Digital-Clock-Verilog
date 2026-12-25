@@ -25,6 +25,23 @@ The FPGA board provides a 100 MHz clock signal. I used clock division to generat
 | `digital_clock_tb.v` | Testbench for simulation |
 | `digital_clock_top.xdc` | FPGA pin assignments |
 
+## Project Images
+
+### FPGA Implementation
+![FPGA Output](fpga_output.jpeg)
+
+![FPGA View](fpga_view.jpeg)
+
+### Circuit Design
+![Schematic](schematic.jpeg)
+
+![Input Output Planning](input%20output%20planning.jpeg)
+
+### Simulation Results
+![Simulation 1](simulation.jpeg)
+
+![Simulation 2](simulation2.jpeg)
+
 ## What I Learned
 
 - Writing and testing Verilog modules.
@@ -38,3 +55,5 @@ The FPGA board provides a 100 MHz clock signal. I used clock division to generat
 This project helped me connect the digital electronics concepts I studied with a practical FPGA implementation. It also improved my understanding of Verilog HDL and hardware debugging.
 
 **Developed by:** Praveen Reddy
+
+
